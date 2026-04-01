@@ -7,6 +7,7 @@
 	import PluginSection from '$lib/components/PluginSection.svelte';
 	import ArchitectureSection from '$lib/components/ArchitectureSection.svelte';
 	import HarmonySection from '$lib/components/HarmonySection.svelte';
+	import RevealOnScroll from '$lib/components/RevealOnScroll.svelte';
 	import GetStarted from '$lib/components/GetStarted.svelte';
 	import EcosystemDiagram from '$lib/components/EcosystemDiagram.svelte';
 	import SponsorSection from '$lib/components/SponsorSection.svelte';
@@ -72,6 +73,43 @@
 	<PluginSection />
 	<ArchitectureSection />
 	<HarmonySection />
+
+	<!-- Use Cases teaser — links to use cases index -->
+	<section class="relative px-6 py-20">
+		<div class="mx-auto max-w-3xl">
+			<RevealOnScroll>
+				<a
+					href="/use-case"
+					class="group block rounded-2xl border border-zinc-800 bg-zinc-900/50 p-8 sm:p-10 transition-all hover:border-zinc-700 hover:bg-zinc-900"
+				>
+					<div class="flex items-start justify-between gap-4">
+						<div>
+							<span class="inline-block rounded-md bg-cyan-400/10 border border-cyan-400/20 px-2.5 py-0.5 font-mono text-[10px] font-medium text-cyan-400 uppercase tracking-wider mb-4">Use Cases</span>
+							<h2 class="font-mono text-2xl font-semibold text-zinc-100 tracking-tight sm:text-3xl group-hover:text-cyan-400 transition-colors">
+								See it in action
+							</h2>
+							<p class="mt-3 text-base text-zinc-400 leading-relaxed max-w-xl">
+								From overnight AI builds to GPU pooling, remote access, and file sync — see how
+								Lamalibre plugins orchestrate self-hosted infrastructure through ticket-scoped sessions.
+							</p>
+						</div>
+						<svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0 mt-2 text-zinc-600 group-hover:text-cyan-400 transition-colors" fill="none" stroke="currentColor" stroke-width="2">
+							<path d="M5 12h14M12 5l7 7-7 7"/>
+						</svg>
+					</div>
+					<div class="mt-5 flex flex-wrap gap-1.5">
+						<span class="rounded-md px-2 py-0.5 font-mono text-[10px] font-medium text-cyan-400 bg-cyan-400/10">Full Ecosystem</span>
+						<span class="rounded-md px-2 py-0.5 font-mono text-[10px] font-medium text-emerald-400 bg-emerald-400/10">Remote Access</span>
+						<span class="rounded-md px-2 py-0.5 font-mono text-[10px] font-medium text-amber-400 bg-amber-400/10">GPU Pooling</span>
+						<span class="rounded-md px-2 py-0.5 font-mono text-[10px] font-medium text-violet-400 bg-violet-400/10">File Sync</span>
+						<span class="rounded-md px-2 py-0.5 font-mono text-[10px] font-medium text-fuchsia-400 bg-fuchsia-400/10">Full Setup</span>
+						<span class="rounded-md bg-zinc-800 px-2 py-0.5 font-mono text-[10px] text-zinc-500">5 scenarios</span>
+					</div>
+				</a>
+			</RevealOnScroll>
+		</div>
+	</section>
+
 	<GetStarted />
 	<EcosystemDiagram />
 	<SponsorSection />

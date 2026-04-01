@@ -34,9 +34,9 @@
 
 		<!-- Desktop nav -->
 		<div class="hidden items-center gap-6 sm:flex">
-			<a href="#plugins" class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors">Plugins</a>
-			<a href="#architecture" class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors">Architecture</a>
-			<a href="#harmony" class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors">Harmony</a>
+			<a href="/#plugins" class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors">Plugins</a>
+			<a href="/#architecture" class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors">Architecture</a>
+			<a href="/#harmony" class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors">Harmony</a>
 			<a
 				href="https://lamalibre.github.io/portlama/"
 				target="_blank"
@@ -55,7 +55,7 @@
 				</svg>
 			</a>
 			<a
-				href="#get-started"
+				href="/#get-started"
 				class="rounded-lg border border-cyan-400/30 bg-cyan-400/5 px-4 py-1.5 font-mono text-xs font-medium text-cyan-400 hover:bg-cyan-400/10 transition-colors"
 				>Get Started</a
 			>
@@ -82,9 +82,9 @@
 	<!-- Mobile menu panel -->
 	{#if mobileOpen}
 		<div class="sm:hidden border-t border-zinc-800/60 bg-zinc-950/95 backdrop-blur-lg px-6 py-5 flex flex-col gap-4">
-			<a href="#plugins" onclick={closeMobile} class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors py-1">Plugins</a>
-			<a href="#architecture" onclick={closeMobile} class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors py-1">Architecture</a>
-			<a href="#harmony" onclick={closeMobile} class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors py-1">Harmony</a>
+			<a href="/#plugins" onclick={closeMobile} class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors py-1">Plugins</a>
+			<a href="/#architecture" onclick={closeMobile} class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors py-1">Architecture</a>
+			<a href="/#harmony" onclick={closeMobile} class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors py-1">Harmony</a>
 			<a
 				href="https://lamalibre.github.io/portlama/"
 				target="_blank"
@@ -105,7 +105,7 @@
 				GitHub
 			</a>
 			<a
-				href="#get-started"
+				href="/#get-started"
 				onclick={closeMobile}
 				class="mt-1 rounded-lg border border-cyan-400/30 bg-cyan-400/5 px-4 py-2 font-mono text-xs font-medium text-cyan-400 hover:bg-cyan-400/10 transition-colors text-center"
 				>Get Started</a

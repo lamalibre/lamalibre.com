@@ -14,10 +14,11 @@
 			</div>
 
 			<div class="flex flex-wrap items-center justify-center gap-6">
-				<a href="#plugins" class="text-xs text-zinc-500 hover:text-zinc-300 transition-colors">Plugins</a>
-				<a href="#architecture" class="text-xs text-zinc-500 hover:text-zinc-300 transition-colors">Architecture</a>
-				<a href="#harmony" class="text-xs text-zinc-500 hover:text-zinc-300 transition-colors">Harmony</a>
-				<a href="#get-started" class="text-xs text-zinc-500 hover:text-zinc-300 transition-colors">Get Started</a>
+				<a href="/#plugins" class="text-xs text-zinc-500 hover:text-zinc-300 transition-colors">Plugins</a>
+				<a href="/#architecture" class="text-xs text-zinc-500 hover:text-zinc-300 transition-colors">Architecture</a>
+				<a href="/#harmony" class="text-xs text-zinc-500 hover:text-zinc-300 transition-colors">Harmony</a>
+				<a href="/use-case" class="text-xs text-zinc-500 hover:text-zinc-300 transition-colors">Use Cases</a>
+				<a href="/#get-started" class="text-xs text-zinc-500 hover:text-zinc-300 transition-colors">Get Started</a>
 				<a
 					href="https://lamalibre.github.io/portlama/"
 					target="_blank"
