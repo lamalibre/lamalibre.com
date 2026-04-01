@@ -1,0 +1,19 @@
+# Third-Party Licenses
+
+## Fonts
+
+### Inter
+- License: SIL Open Font License 1.1
+- Author: Rasmus Andersson
+- Source: https://github.com/rsms/inter
+- File: static/fonts/inter-latin.woff2
+
+### JetBrains Mono
+- License: SIL Open Font License 1.1
+- Author: JetBrains
+- Source: https://github.com/JetBrains/JetBrainsMono
+- File: static/fonts/jetbrains-mono-latin.woff2
+
+---
+
+SIL Open Font License 1.1: https://scripts.sil.org/OFL
