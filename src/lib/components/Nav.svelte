@@ -38,7 +38,7 @@
 			<a href="/#architecture" class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors">Architecture</a>
 			<a href="/#harmony" class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors">Harmony</a>
 			<a
-				href="https://lamalibre.github.io/portlama/"
+				href="https://lamalibre.github.io/lamaste/"
 				target="_blank"
 				rel="noopener noreferrer"
 				class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors">Docs</a
@@ -86,7 +86,7 @@
 			<a href="/#architecture" onclick={closeMobile} class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors py-1">Architecture</a>
 			<a href="/#harmony" onclick={closeMobile} class="text-sm text-zinc-400 hover:text-zinc-100 transition-colors py-1">Harmony</a>
 			<a
-				href="https://lamalibre.github.io/portlama/"
+				href="https://lamalibre.github.io/lamaste/"
 				target="_blank"
 				rel="noopener noreferrer"
 				onclick={closeMobile}

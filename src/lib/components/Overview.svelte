@@ -24,7 +24,7 @@
 
 		<RevealOnScroll delay={240}>
 			<div class="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-5">
-				<!-- Portlama (core) -->
+				<!-- Lamaste (core) -->
 				<div
 					class="flex flex-col items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-zinc-600 hover:shadow-lg hover:shadow-black/30"
 				>
@@ -32,7 +32,7 @@
 						<circle cx="20" cy="20" r="16" fill="none" stroke={coreColor} stroke-width="2" />
 						<circle cx="20" cy="20" r="5" fill={coreColor} />
 					</svg>
-					<span class="font-mono text-xs font-semibold text-zinc-200">Portlama</span>
+					<span class="font-mono text-xs font-semibold text-zinc-200">Lamaste</span>
 					<span class="text-[10px] text-zinc-500">Core</span>
 				</div>
 

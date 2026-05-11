@@ -45,7 +45,7 @@
 		<RevealOnScroll delay={200}>
 			<div class="mt-10 flex justify-center">
 				<svg viewBox="0 0 600 600" class="w-full max-w-lg">
-					<!-- Central Portlama -->
+					<!-- Central Lamaste -->
 					<circle cx="300" cy="300" r="55" fill="#18181b" stroke="#22d3ee" stroke-width="2.5" />
 					<text
 						x="300"
@@ -54,7 +54,7 @@
 						fill="#22d3ee"
 						font-family="'JetBrains Mono', monospace"
 						font-size="14"
-						font-weight="600">Portlama</text
+						font-weight="600">Lamaste</text
 					>
 					<text x="300" y="314" text-anchor="middle" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="10"
 						>Core</text

@@ -9,7 +9,7 @@
 	let activeStep = $state<number | null>(null);
 
 	const pluginColorMap: Record<string, string> = {
-		Portlama: '#22d3ee',
+		Lamaste: '#22d3ee',
 		Sync: '#a78bfa'
 	};
 
@@ -27,20 +27,20 @@
 	const timeline: TimelineStep[] = [
 		{
 			time: 'Step 1',
-			title: 'Sync agents register with Portlama',
+			title: 'Sync agents register with Lamaste',
 			description:
-				'Each device runs a Sync agent that registers with the Portlama instance. The Sync server runs on a Mac that acts as the central storage node. Agents connect through Portlama tunnels.',
-			plugins: ['Sync', 'Portlama'],
+				'Each device runs a Sync agent that registers with the Lamaste instance. The Sync server runs on a Mac that acts as the central storage node. Agents connect through Lamaste tunnels.',
+			plugins: ['Sync', 'Lamaste'],
 			color: '#a78bfa',
 			detail:
-				'The Sync server stores files on local disk (or any S3-compatible storage). Agents maintain a persistent tunnel through Portlama. The server tracks file versions and handles conflict resolution.'
+				'The Sync server stores files on local disk (or any S3-compatible storage). Agents maintain a persistent tunnel through Lamaste. The server tracks file versions and handles conflict resolution.'
 		},
 		{
 			time: 'Step 2',
 			title: 'Onur gets full access, Ozgul gets read-only',
 			description:
-				'Portlama issues tickets with different scopes. Onur\'s desktop gets sync:read and sync:write on /org/app/. Ozgul\'s laptop gets sync:read only. Same server, same files — different permissions enforced by tickets.',
-			plugins: ['Sync', 'Portlama'],
+				'Lamaste issues tickets with different scopes. Onur\'s desktop gets sync:read and sync:write on /org/app/. Ozgul\'s laptop gets sync:read only. Same server, same files — different permissions enforced by tickets.',
+			plugins: ['Sync', 'Lamaste'],
 			color: '#22d3ee',
 			ticket: {
 				subject: 'onur-desktop',
@@ -52,7 +52,7 @@
 			time: 'Step 3',
 			title: 'Onur saves a file',
 			description:
-				'Onur edits a file on his desktop. The Sync agent detects the change and pushes it to the Sync server through the Portlama tunnel. The server validates the ticket\'s write scope before accepting.',
+				'Onur edits a file on his desktop. The Sync agent detects the change and pushes it to the Sync server through the Lamaste tunnel. The server validates the ticket\'s write scope before accepting.',
 			plugins: ['Sync'],
 			color: '#a78bfa',
 			detail:
@@ -72,7 +72,7 @@
 			title: 'Ibrahim syncs two scopes',
 			description:
 				'Ibrahim\'s ticket includes both /org/app/ (shared) and /personal/ibrahim/ (private). He works on shared code and keeps personal notes. Onur and Ozgul never see his personal files — the scope boundary is enforced at the server.',
-			plugins: ['Sync', 'Portlama'],
+			plugins: ['Sync', 'Lamaste'],
 			color: '#f472b6',
 			ticket: {
 				subject: 'ibrahim-desktop',
@@ -95,7 +95,7 @@
 			title: 'Tickets expire at midnight',
 			description:
 				'All tickets expire at their scheduled time. Agents disconnect gracefully. Tomorrow, new tickets are issued. If a device is lost or compromised, simply don\'t issue a new ticket — access is revoked instantly.',
-			plugins: ['Portlama'],
+			plugins: ['Lamaste'],
 			color: '#22d3ee',
 			detail:
 				'Ticket expiry is the default access revocation mechanism. There\'s no need to manage SSH keys, rotate passwords, or update access control lists. A compromised device simply doesn\'t get a new ticket.'
@@ -156,7 +156,7 @@
 					<span
 						class="rounded-md px-2 py-0.5 font-mono text-[10px] font-medium"
 						style="color: #22d3ee; background: #22d3ee15"
-					>Portlama</span>
+					>Lamaste</span>
 				</div>
 				<h1 class="font-mono text-3xl font-semibold text-zinc-100 tracking-tight sm:text-4xl">
 					Sync Files Across Devices
@@ -224,7 +224,7 @@
 						</table>
 					</div>
 					<p class="mt-4 text-xs text-zinc-600">
-						Permissions are enforced at the Sync server level via Portlama tickets. No client-side trust.
+						Permissions are enforced at the Sync server level via Lamaste tickets. No client-side trust.
 					</p>
 				</div>
 			</RevealOnScroll>

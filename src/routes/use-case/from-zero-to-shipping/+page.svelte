@@ -277,7 +277,7 @@
 	<meta property="og:title" content="From Zero to Shipping — Lamalibre Use Case" />
 	<meta
 		property="og:description"
-		content="A startup sets up Portlama, Sync, Herd, Shell, and Caravana from scratch. Three isolated workstreams, six people, ~$41/month."
+		content="A startup sets up Lamaste, Sync, Herd, Shell, and Caravana from scratch. Three isolated workstreams, six people, ~$41/month."
 	/>
 	<meta property="og:type" content="article" />
 	<meta property="og:url" content="https://lamalibre.com/use-case/from-zero-to-shipping" />
@@ -298,7 +298,7 @@
 			<!-- Hero -->
 			<div class="mb-8 text-center">
 				<div class="flex flex-wrap items-center justify-center gap-3 mb-4">
-					{#each ['Portlama', 'Sync', 'Herd', 'Caravana', 'Shell'] as plugin}
+					{#each ['Lamaste', 'Sync', 'Herd', 'Caravana', 'Shell'] as plugin}
 						<span
 							class="rounded-md px-2 py-0.5 font-mono text-[10px] font-medium"
 							style="color: {pluginColorMap[plugin]}; background: {pluginColorMap[plugin]}15"
@@ -325,8 +325,8 @@
 						<span class="ml-2 font-mono text-[10px] text-zinc-600">novacraft-setup</span>
 					</div>
 					<div class="font-mono text-xs leading-relaxed space-y-1">
-						<div class="text-zinc-500">$ npx create-portlama@latest</div>
-						<div class="text-cyan-400/60">&nbsp;&nbsp;Portlama running on hub.novacraft.dev:443</div>
+						<div class="text-zinc-500">$ npx create-lamaste@latest</div>
+						<div class="text-cyan-400/60">&nbsp;&nbsp;Lamaste running on hub.novacraft.dev:443</div>
 						<div class="text-zinc-500">$ npx create-herd@latest</div>
 						<div class="text-amber-400/60">&nbsp;&nbsp;Pool: 6 models, 2 GPU nodes</div>
 						<div class="text-zinc-500">$ npx create-sync@latest</div>

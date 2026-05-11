@@ -20,7 +20,7 @@
 				<a href="/use-case" class="text-xs text-zinc-500 hover:text-zinc-300 transition-colors">Use Cases</a>
 				<a href="/#get-started" class="text-xs text-zinc-500 hover:text-zinc-300 transition-colors">Get Started</a>
 				<a
-					href="https://lamalibre.github.io/portlama/"
+					href="https://lamalibre.github.io/lamaste/"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="text-xs text-zinc-500 hover:text-zinc-300 transition-colors">Docs</a

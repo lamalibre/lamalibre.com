@@ -173,7 +173,7 @@
 		</div>
 		<div class="foot-fade flex flex-wrap gap-2" class:foot-visible={mounted} style="--delay: 2200ms">
 			<span class="rounded px-2 py-0.5 font-mono text-[9px] text-cyan-400/80 bg-cyan-400/10 border border-cyan-400/15">Phase 1: DNS + Droplet</span>
-			<span class="rounded px-2 py-0.5 font-mono text-[9px] text-violet-400/80 bg-violet-400/10 border border-violet-400/15">Phase 2: Portlama Hub</span>
+			<span class="rounded px-2 py-0.5 font-mono text-[9px] text-violet-400/80 bg-violet-400/10 border border-violet-400/15">Phase 2: Lamaste Hub</span>
 			<span class="rounded px-2 py-0.5 font-mono text-[9px] text-emerald-400/80 bg-emerald-400/10 border border-emerald-400/15">Phase 3–4: Team</span>
 			<span class="rounded px-2 py-0.5 font-mono text-[9px] text-amber-400/80 bg-amber-400/10 border border-amber-400/15">Phase 5: GPU Pool</span>
 			<span class="rounded px-2 py-0.5 font-mono text-[9px] text-zinc-400/80 bg-zinc-800 border border-zinc-700/50">+6 more</span>

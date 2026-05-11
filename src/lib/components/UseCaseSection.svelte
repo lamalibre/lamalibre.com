@@ -28,7 +28,7 @@
 			title: 'Onur pushes code',
 			description:
 				'Onur finishes a refactor on his desktop. Client A\'s Sync agent pushes to /org/app/ on the Mac. Ozgul receives a read-only copy on her laptop. Ibrahim\'s desktop gets the full read/write sync.',
-			plugins: ['Sync', 'Portlama'],
+			plugins: ['Sync', 'Lamaste'],
 			color: '#a78bfa',
 			ticket: {
 				subject: 'onur-desktop',
@@ -54,8 +54,8 @@
 			time: '6:00 PM',
 			title: 'Onur adds a feature to the backlog',
 			description:
-				'Onur closes his laptop. Caravana is watching the backlog. It picks up the feature request and requests a compound ticket from Portlama.',
-			plugins: ['Caravana', 'Portlama'],
+				'Onur closes his laptop. Caravana is watching the backlog. It picks up the feature request and requests a compound ticket from Lamaste.',
+			plugins: ['Caravana', 'Lamaste'],
 			color: '#fb923c',
 			ticket: {
 				subject: 'caravana-agent',
@@ -118,7 +118,7 @@
 	];
 
 	const pluginColorMap: Record<string, string> = {
-		Portlama: '#22d3ee',
+		Lamaste: '#22d3ee',
 		Sync: '#a78bfa',
 		Herd: '#fbbf24',
 		Caravana: '#fb923c',
@@ -149,7 +149,7 @@
 					<svg viewBox="0 0 720 420" class="w-full max-w-2xl" style="height: auto;">
 						<!-- DO Droplet -->
 						<rect x="220" y="10" width="280" height="80" rx="12" fill="#18181b" stroke="#22d3ee" stroke-width="1.5"/>
-						<text x="360" y="38" text-anchor="middle" fill="#22d3ee" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600">Portlama</text>
+						<text x="360" y="38" text-anchor="middle" fill="#22d3ee" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600">Lamaste</text>
 						<text x="300" y="60" text-anchor="middle" fill="#71717a" font-family="'Inter', sans-serif" font-size="10">Sync Server</text>
 						<text x="420" y="60" text-anchor="middle" fill="#71717a" font-family="'Inter', sans-serif" font-size="10">Caravana</text>
 						<text x="360" y="78" text-anchor="middle" fill="#3f3f46" font-family="'Inter', sans-serif" font-size="9">DigitalOcean</text>
@@ -166,7 +166,7 @@
 						<text x="500" y="196" text-anchor="middle" fill="#71717a" font-family="'Inter', sans-serif" font-size="9">Claude Code + Herd + Shell</text>
 						<text x="500" y="216" text-anchor="middle" fill="#3f3f46" font-family="'Inter', sans-serif" font-size="9">Multipass · overnight builds</text>
 
-						<!-- Connections: Portlama → Mac, Portlama → VM -->
+						<!-- Connections: Lamaste → Mac, Lamaste → VM -->
 						<line x1="310" y1="90" x2="240" y2="150" stroke="#3f3f46" stroke-width="1" stroke-dasharray="4"/>
 						<line x1="410" y1="90" x2="480" y2="150" stroke="#3f3f46" stroke-width="1" stroke-dasharray="4"/>
 
@@ -374,7 +374,7 @@
 				<!-- All ticket flows view -->
 				<h2 class="font-mono text-2xl font-semibold text-zinc-100 sm:text-3xl">Every Arrow is a Ticket</h2>
 				<p class="mt-4 text-base text-zinc-400 leading-relaxed">
-					Every connection between plugins is authorized by a time-bound, scope-limited ticket issued by Portlama.
+					Every connection between plugins is authorized by a time-bound, scope-limited ticket issued by Lamaste.
 					No ticket, no access — even on the same infrastructure.
 				</p>
 

@@ -74,7 +74,7 @@ export interface Step {
 export type DiagramTab = 'infra' | 'access' | 'interactions';
 
 export const pluginColorMap: Record<string, string> = {
-	Portlama: '#22d3ee',
+	Lamaste: '#22d3ee',
 	Sync: '#a78bfa',
 	Herd: '#fbbf24',
 	Caravana: '#fb923c',

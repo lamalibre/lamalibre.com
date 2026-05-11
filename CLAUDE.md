@@ -30,7 +30,7 @@ Single-page landing site. All sections are components in `src/lib/components/`:
 | `Nav` | Fixed nav bar with scroll-aware transparency |
 | `Hero` | Typed title animation + CTAs |
 | `Overview` | Project grid showing all 10 projects |
-| `CoreDiagram` | Animated SVG of Portlama's architecture |
+| `CoreDiagram` | Animated SVG of Lamaste's architecture |
 | `PluginSection` | Plugin cards + detail modal on click |
 | `ArchitectureSection` | Architecture cards (dual-mode, anatomy, security) with modal |
 | `HarmonySection` | Intelligence chain flow + shared DNA modal |

@@ -9,7 +9,7 @@
 	let activeStep = $state<number | null>(null);
 
 	const pluginColorMap: Record<string, string> = {
-		Portlama: '#22d3ee',
+		Lamaste: '#22d3ee',
 		Shell: '#34d399'
 	};
 
@@ -27,20 +27,20 @@
 	const timeline: TimelineStep[] = [
 		{
 			time: 'Step 1',
-			title: 'Portlama tunnel is already running',
+			title: 'Lamaste tunnel is already running',
 			description:
-				'Your home server runs Portlama with the Shell plugin registered. The tunnel is persistent — it reconnects automatically. No port forwarding, no dynamic DNS, no firewall rules.',
-			plugins: ['Portlama'],
+				'Your home server runs Lamaste with the Shell plugin registered. The tunnel is persistent — it reconnects automatically. No port forwarding, no dynamic DNS, no firewall rules.',
+			plugins: ['Lamaste'],
 			color: '#22d3ee',
 			detail:
-				'Portlama maintains a persistent outbound connection to its relay. Because the connection is outbound, no inbound ports need to be open. The tunnel survives network changes and reconnects automatically.'
+				'Lamaste maintains a persistent outbound connection to its relay. Because the connection is outbound, no inbound ports need to be open. The tunnel survives network changes and reconnects automatically.'
 		},
 		{
 			time: 'Step 2',
 			title: 'You request a Shell ticket',
 			description:
-				'From a coffee shop, you authenticate with Portlama and request a Shell session ticket. The ticket is scoped to shell:session and expires in 8 hours.',
-			plugins: ['Portlama'],
+				'From a coffee shop, you authenticate with Lamaste and request a Shell session ticket. The ticket is scoped to shell:session and expires in 8 hours.',
+			plugins: ['Lamaste'],
 			color: '#22d3ee',
 			ticket: {
 				subject: 'onur-laptop',
@@ -52,8 +52,8 @@
 			time: 'Step 3',
 			title: 'Shell creates a tmux session',
 			description:
-				'Shell receives your ticket, validates it with Portlama, and creates a new tmux session on your home server. The session is named after the ticket subject for traceability.',
-			plugins: ['Shell', 'Portlama'],
+				'Shell receives your ticket, validates it with Lamaste, and creates a new tmux session on your home server. The session is named after the ticket subject for traceability.',
+			plugins: ['Shell', 'Lamaste'],
 			color: '#34d399',
 			detail:
 				'Shell uses tmux as the session backend. This means you get persistent sessions — if your laptop disconnects, the session keeps running. Reconnect and pick up where you left off.'
@@ -62,11 +62,11 @@
 			time: 'Step 4',
 			title: 'You work through the tunnel',
 			description:
-				'Your terminal is relayed through the Portlama tunnel. You edit files, run builds, check logs — exactly as if you were sitting at the server. Latency is minimal because the tunnel is direct.',
+				'Your terminal is relayed through the Lamaste tunnel. You edit files, run builds, check logs — exactly as if you were sitting at the server. Latency is minimal because the tunnel is direct.',
 			plugins: ['Shell'],
 			color: '#34d399',
 			detail:
-				'Shell relays the terminal over WebSocket through the Portlama tunnel. The tmux session means you can split panes, detach, and reattach. Everything works as expected.'
+				'Shell relays the terminal over WebSocket through the Lamaste tunnel. The tmux session means you can split panes, detach, and reattach. Everything works as expected.'
 		},
 		{
 			time: 'Step 5',
@@ -83,19 +83,19 @@
 			title: 'Ticket expires, session ends',
 			description:
 				'After 8 hours, the ticket expires. Shell terminates the tmux session and saves the recording. No lingering access. Tomorrow you request a new ticket.',
-			plugins: ['Shell', 'Portlama'],
+			plugins: ['Shell', 'Lamaste'],
 			color: '#22d3ee',
 			blocked: 'After expiry, the same ticket cannot be reused. A new ticket must be issued for a new session.'
 		}
 	];
 
 	const advantages = [
-		{ label: 'No SSH keys to manage', detail: 'Portlama handles authentication via tickets' },
+		{ label: 'No SSH keys to manage', detail: 'Lamaste handles authentication via tickets' },
 		{ label: 'No ports to open', detail: 'Tunnel is outbound-only from your server' },
 		{ label: 'Sessions survive disconnects', detail: 'tmux keeps your work running' },
 		{ label: 'Full session recording', detail: 'Every command captured for replay' },
 		{ label: 'Time-bound access', detail: 'Tickets expire automatically' },
-		{ label: 'No third-party relay', detail: 'Your Portlama instance, your infrastructure' }
+		{ label: 'No third-party relay', detail: 'Your Lamaste instance, your infrastructure' }
 	];
 </script>
 
@@ -104,12 +104,12 @@
 	<link rel="canonical" href="https://lamalibre.com/use-case/remote-access" />
 	<meta
 		name="description"
-		content="Access your home server from anywhere without SSH. Portlama tunnels + Shell's tmux relay give you secure, recorded terminal sessions with ticket-scoped access."
+		content="Access your home server from anywhere without SSH. Lamaste tunnels + Shell's tmux relay give you secure, recorded terminal sessions with ticket-scoped access."
 	/>
 	<meta property="og:title" content="Remote Access Without SSH — Lamalibre Use Case" />
 	<meta
 		property="og:description"
-		content="No SSH, no port forwarding — just Portlama tunnels and Shell's tmux relay. Secure, recorded terminal sessions from anywhere."
+		content="No SSH, no port forwarding — just Lamaste tunnels and Shell's tmux relay. Secure, recorded terminal sessions from anywhere."
 	/>
 	<meta property="og:type" content="article" />
 	<meta property="og:url" content="https://lamalibre.com/use-case/remote-access" />
@@ -146,7 +146,7 @@
 					<span
 						class="rounded-md px-2 py-0.5 font-mono text-[10px] font-medium"
 						style="color: #22d3ee; background: #22d3ee15"
-					>Portlama</span>
+					>Lamaste</span>
 				</div>
 				<h1 class="font-mono text-3xl font-semibold text-zinc-100 tracking-tight sm:text-4xl">
 					Remote Access Without SSH
@@ -156,7 +156,7 @@
 			<RevealOnScroll delay={120}>
 				<p class="mt-4 max-w-2xl text-lg text-zinc-400 leading-relaxed">
 					Access your home server from a coffee shop. No SSH, no port forwarding, no dynamic DNS.
-					Portlama tunnels carry Shell's tmux sessions — every keystroke recorded, every session
+					Lamaste tunnels carry Shell's tmux sessions — every keystroke recorded, every session
 					time-bound.
 				</p>
 			</RevealOnScroll>
@@ -172,9 +172,9 @@
 							<text x="100" y="148" text-anchor="middle" fill="#71717a" font-family="'Inter', sans-serif" font-size="9">Coffee shop / anywhere</text>
 							<text x="100" y="166" text-anchor="middle" fill="#3f3f46" font-family="'Inter', sans-serif" font-size="9">Shell CLI + ticket</text>
 
-							<!-- Portlama relay -->
+							<!-- Lamaste relay -->
 							<rect x="240" y="80" width="160" height="120" rx="12" fill="#18181b" stroke="#22d3ee" stroke-width="1.5"/>
-							<text x="320" y="110" text-anchor="middle" fill="#22d3ee" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600">Portlama</text>
+							<text x="320" y="110" text-anchor="middle" fill="#22d3ee" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600">Lamaste</text>
 							<text x="320" y="130" text-anchor="middle" fill="#71717a" font-family="'Inter', sans-serif" font-size="9">Tunnel relay</text>
 							<text x="320" y="148" text-anchor="middle" fill="#71717a" font-family="'Inter', sans-serif" font-size="9">Ticket validation</text>
 							<text x="320" y="166" text-anchor="middle" fill="#71717a" font-family="'Inter', sans-serif" font-size="9">mTLS termination</text>
@@ -206,7 +206,7 @@
 							<rect x="20" y="255" width="10" height="4" rx="2" fill="#34d399"/>
 							<text x="36" y="259" fill="#71717a" font-family="'Inter', sans-serif" font-size="9">Shell session</text>
 							<rect x="140" y="255" width="10" height="4" rx="2" fill="#22d3ee"/>
-							<text x="156" y="259" fill="#71717a" font-family="'Inter', sans-serif" font-size="9">Portlama tunnel</text>
+							<text x="156" y="259" fill="#71717a" font-family="'Inter', sans-serif" font-size="9">Lamaste tunnel</text>
 							<rect x="280" y="255" width="10" height="4" rx="2" fill="#f472b6"/>
 							<text x="296" y="259" fill="#71717a" font-family="'Inter', sans-serif" font-size="9">session recording</text>
 						</svg>

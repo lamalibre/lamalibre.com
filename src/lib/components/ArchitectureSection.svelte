@@ -6,7 +6,7 @@
 	let activeTab: 'dual' | 'anatomy' | 'security' = $state('dual');
 
 	const layers = [
-		{ name: 'Server Plugin', desc: 'Fastify 5 — integrates into Portlama or runs standalone', color: '#22d3ee' },
+		{ name: 'Server Plugin', desc: 'Fastify 5 — integrates into Lamaste or runs standalone', color: '#22d3ee' },
 		{ name: 'Agent Daemon', desc: 'Local service manager — launchd on macOS, systemd on Linux', color: '#34d399' },
 		{ name: 'CLI Tool', desc: 'Interactive terminal interface — @clack/prompts', color: '#fbbf24' },
 		{ name: 'Desktop App', desc: 'Tauri v2 + Svelte 5 + Tailwind — native on every OS', color: '#a78bfa' },
@@ -117,12 +117,12 @@
 					<div class="rounded-xl border border-zinc-800 bg-zinc-900 p-6 text-center">
 						<h3 class="font-mono text-base font-semibold text-emerald-400 mb-3">Standalone</h3>
 						<p class="text-sm text-zinc-400">Own port. Own CA. Own auth.</p>
-						<p class="mt-3 text-xs text-zinc-600">No Portlama required</p>
+						<p class="mt-3 text-xs text-zinc-600">No Lamaste required</p>
 					</div>
 					<div class="rounded-xl border border-cyan-400/20 bg-zinc-900 p-6 text-center">
 						<h3 class="font-mono text-base font-semibold text-cyan-400 mb-3">Plugin</h3>
 						<p class="text-sm text-zinc-400">mTLS. Shared auth. Admin panel.</p>
-						<p class="mt-3 text-xs text-zinc-600">Integrated into Portlama</p>
+						<p class="mt-3 text-xs text-zinc-600">Integrated into Lamaste</p>
 					</div>
 				</div>
 			{:else if activeTab === 'anatomy'}

@@ -19,7 +19,7 @@
 	<link rel="canonical" href="https://lamalibre.com" />
 	<meta
 		name="description"
-		content="Lamalibre is a plugin ecosystem built around Portlama, a self-hosted secure tunneling platform. Each plugin solves a specific infrastructure problem. Together, they form a harmonious system."
+		content="Lamalibre is a plugin ecosystem built around Lamaste, a self-hosted secure tunneling platform. Each plugin solves a specific infrastructure problem. Together, they form a harmonious system."
 	/>
 
 	<!-- Open Graph -->
@@ -50,7 +50,7 @@
 		'@type': 'SoftwareApplication',
 		name: 'Lamalibre',
 		description:
-			'A plugin ecosystem built around Portlama, a self-hosted secure tunneling platform.',
+			'A plugin ecosystem built around Lamaste, a self-hosted secure tunneling platform.',
 		applicationCategory: 'DeveloperApplication',
 		operatingSystem: 'macOS, Linux',
 		url: 'https://lamalibre.com',

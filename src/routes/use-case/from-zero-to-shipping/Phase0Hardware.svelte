@@ -43,7 +43,7 @@
 			name: 'CLOUD (NYC1)',
 			color: '#22d3ee',
 			machines: [
-				{ name: 'DO Droplet', spec: '1 vCPU · 1GB · $6/mo', power: null, color: '#22d3ee', roles: [{ label: 'Portlama hub', color: 'cyan' }, { label: 'relay', color: 'zinc' }] },
+				{ name: 'DO Droplet', spec: '1 vCPU · 1GB · $6/mo', power: null, color: '#22d3ee', roles: [{ label: 'Lamaste hub', color: 'cyan' }, { label: 'relay', color: 'zinc' }] },
 				{ name: 'Spaces + H100', spec: 'S3 $5/mo + on-demand GPU', power: null, color: '#e879f9', roles: [{ label: 'training', color: 'fuchsia' }, { label: '~$3.50/run', color: 'zinc' }] },
 			]
 		}
@@ -152,7 +152,7 @@
 				<span class="text-cyan-400">production</span>
 			</div>
 			<p class="mt-2 text-center text-[11px] text-zinc-600">
-				Each environment runs its own Portlama agent with isolated Sync scopes. Code promotes through the pipeline via ticket-scoped deploys.
+				Each environment runs its own Lamaste agent with isolated Sync scopes. Code promotes through the pipeline via ticket-scoped deploys.
 			</p>
 		</div>
 	</div>

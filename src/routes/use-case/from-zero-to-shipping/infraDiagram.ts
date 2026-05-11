@@ -2,7 +2,7 @@ import type { InfraNode, InfraConnection } from './types';
 
 export const infraNodes: InfraNode[] = [
 	// Cloud tier (y=50)
-	{ id: 'do-droplet', label: 'DO Droplet', sublabel: 'Portlama Hub · NYC1', x: 280, y: 50, color: '#22d3ee', icon: 'cloud', appearsAt: 1 },
+	{ id: 'do-droplet', label: 'DO Droplet', sublabel: 'Lamaste Hub · NYC1', x: 280, y: 50, color: '#22d3ee', icon: 'cloud', appearsAt: 1 },
 	{ id: 'do-spaces', label: 'DO Spaces', sublabel: 'Training staging', x: 500, y: 50, color: '#0ea5e9', icon: 'db', appearsAt: 9 },
 	{ id: 'h100', label: 'H100 GPU', sublabel: 'On-demand · NYC1', x: 680, y: 50, color: '#e879f9', icon: 'gpu', appearsAt: 9 },
 

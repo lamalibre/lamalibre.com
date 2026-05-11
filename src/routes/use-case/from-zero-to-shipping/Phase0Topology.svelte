@@ -100,7 +100,7 @@
 			fx: 335, fy: 155, ex: 262, ey: 217, ca: [0, 1],
 			services: [
 				{ name: 'Staging Env', color: '#38bdf8', scopes: ['/product (staging)'] },
-				{ name: 'Portlama Agent', color: '#a78bfa', scopes: ['/product'] }
+				{ name: 'Lamaste Agent', color: '#a78bfa', scopes: ['/product'] }
 			]
 		},
 		{
@@ -108,7 +108,7 @@
 			fx: 490, fy: 155, ex: 417, ey: 217, ca: [],
 			services: [
 				{ name: 'Beta Env', color: '#38bdf8', scopes: ['/product (beta)'] },
-				{ name: 'Portlama Agent', color: '#a78bfa', scopes: ['/product'] }
+				{ name: 'Lamaste Agent', color: '#a78bfa', scopes: ['/product'] }
 			]
 		},
 		{
@@ -148,7 +148,7 @@
 			name: 'DO Droplet', spec: '$6/mo · Hub', color: '#22d3ee',
 			fx: 320, fy: 30, ex: 182, ey: 92, ca: [0, 1, 2, 3, 6],
 			services: [
-				{ name: 'Portlama Hub', color: '#22d3ee', scopes: ['all scopes'] },
+				{ name: 'Lamaste Hub', color: '#22d3ee', scopes: ['all scopes'] },
 				{ name: 'Tunnel Relay', color: '#38bdf8', scopes: ['(public endpoint)'] },
 				{ name: 'Ticket Issuer', color: '#a78bfa', scopes: ['(auth)'] }
 			]

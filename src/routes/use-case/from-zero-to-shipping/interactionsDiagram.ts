@@ -2,7 +2,7 @@ import type { InteractionNode, InteractionConnection } from './types';
 
 export const interactionNodes: InteractionNode[] = [
 	// Plugin servers (top, y=50) — these run on infrastructure
-	{ id: 'srv-portlama', label: 'Portlama Hub', sublabel: 'ticket issuer · mTLS', x: 400, y: 50, color: '#22d3ee', kind: 'server', appearsAt: 1 },
+	{ id: 'srv-lamaste', label: 'Lamaste Hub', sublabel: 'ticket issuer · mTLS', x: 400, y: 50, color: '#22d3ee', kind: 'server', appearsAt: 1 },
 	{ id: 'srv-sync', label: 'Sync Server', sublabel: 'file storage · scopes', x: 160, y: 150, color: '#a78bfa', kind: 'server', appearsAt: 6 },
 	{ id: 'srv-herd', label: 'Herd Hub', sublabel: 'inference pool · routing', x: 400, y: 150, color: '#fbbf24', kind: 'server', appearsAt: 5 },
 	{ id: 'srv-shell', label: 'Shell Server', sublabel: 'tmux relay · recording', x: 640, y: 150, color: '#34d399', kind: 'server', appearsAt: 6 },
@@ -23,10 +23,10 @@ export const interactionNodes: InteractionNode[] = [
 ];
 
 export const interactionConnections: InteractionConnection[] = [
-	// Portlama issues tickets to all servers
-	{ from: 'srv-portlama', to: 'srv-sync', color: '#22d3ee', label: 'mTLS + tickets', appearsAt: 6 },
-	{ from: 'srv-portlama', to: 'srv-herd', color: '#22d3ee', label: 'mTLS + tickets', appearsAt: 5 },
-	{ from: 'srv-portlama', to: 'srv-shell', color: '#22d3ee', label: 'mTLS + tickets', appearsAt: 6 },
+	// Lamaste issues tickets to all servers
+	{ from: 'srv-lamaste', to: 'srv-sync', color: '#22d3ee', label: 'mTLS + tickets', appearsAt: 6 },
+	{ from: 'srv-lamaste', to: 'srv-herd', color: '#22d3ee', label: 'mTLS + tickets', appearsAt: 5 },
+	{ from: 'srv-lamaste', to: 'srv-shell', color: '#22d3ee', label: 'mTLS + tickets', appearsAt: 6 },
 
 	// Sync agents ↔ Sync server
 	{ from: 'agt-sync-alex', to: 'srv-sync', color: '#a78bfa', label: 'push/pull', appearsAt: 6 },

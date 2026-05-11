@@ -3,11 +3,11 @@
 	import { plugins, pluginColorMap } from '$lib/data/plugins';
 
 	const coreProject = {
-		name: 'Portlama',
+		name: 'Lamaste',
 		tagline: 'The core tunneling platform. All plugins build on this.',
 		color: '#22d3ee',
-		docs: 'https://lamalibre.github.io/portlama/',
-		github: 'https://github.com/lamalibre/portlama'
+		docs: 'https://lamalibre.github.io/lamaste/',
+		github: 'https://github.com/lamalibre/lamaste'
 	};
 
 	const featured = plugins.filter((p) =>
@@ -25,16 +25,16 @@
 
 		<RevealOnScroll delay={120}>
 			<p class="mt-4 max-w-2xl text-lg text-zinc-400 leading-relaxed">
-				Each plugin has its own installer, desktop app, and CLI. No Portlama required — every plugin works standalone.
+				Each plugin has its own installer, desktop app, and CLI. No Lamaste required — every plugin works standalone.
 				Check each project's quickstart guide to get up and running.
 			</p>
 		</RevealOnScroll>
 
 		<RevealOnScroll delay={240}>
 			<div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-				<!-- Portlama (Core) -->
+				<!-- Lamaste (Core) -->
 				<div class="rounded-xl border border-zinc-800 bg-zinc-900 p-6 flex flex-col">
-					<h3 class="font-mono text-sm font-semibold text-cyan-400 mb-2">Portlama (Core)</h3>
+					<h3 class="font-mono text-sm font-semibold text-cyan-400 mb-2">Lamaste (Core)</h3>
 					<p class="text-xs text-zinc-500 leading-relaxed mb-4 flex-1">{coreProject.tagline}</p>
 					<div class="flex gap-2">
 						<a

@@ -1,6 +1,6 @@
 # lamalibre.com
 
-The website for [Lamalibre](https://lamalibre.com) — a plugin ecosystem for self-hosted infrastructure, built around [Portlama](https://github.com/lamalibre/portlama).
+The website for [Lamalibre](https://lamalibre.com) — a plugin ecosystem for self-hosted infrastructure, built around [Lamaste](https://github.com/lamalibre/lamaste).
 
 ## Tech Stack
 

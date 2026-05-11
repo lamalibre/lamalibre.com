@@ -31,7 +31,7 @@
 			</div>
 			<div class="mt-3 flex flex-wrap gap-1">
 				<span class="rounded px-1.5 py-0.5 font-mono text-[9px] text-sky-400 bg-sky-400/10">staging</span>
-				<span class="rounded px-1.5 py-0.5 font-mono text-[9px] text-zinc-400 bg-zinc-800">Portlama agent</span>
+				<span class="rounded px-1.5 py-0.5 font-mono text-[9px] text-zinc-400 bg-zinc-800">Lamaste agent</span>
 			</div>
 		</div>
 
@@ -59,7 +59,7 @@
 			</div>
 			<div class="mt-3 flex flex-wrap gap-1">
 				<span class="rounded px-1.5 py-0.5 font-mono text-[9px] text-emerald-400 bg-emerald-400/10">beta</span>
-				<span class="rounded px-1.5 py-0.5 font-mono text-[9px] text-zinc-400 bg-zinc-800">Portlama agent</span>
+				<span class="rounded px-1.5 py-0.5 font-mono text-[9px] text-zinc-400 bg-zinc-800">Lamaste agent</span>
 			</div>
 		</div>
 
@@ -86,7 +86,7 @@
 			</div>
 			<div class="mt-3 flex flex-wrap gap-1">
 				<span class="rounded px-1.5 py-0.5 font-mono text-[9px] text-amber-400 bg-amber-400/10">alpha</span>
-				<span class="rounded px-1.5 py-0.5 font-mono text-[9px] text-zinc-400 bg-zinc-800">Portlama agent</span>
+				<span class="rounded px-1.5 py-0.5 font-mono text-[9px] text-zinc-400 bg-zinc-800">Lamaste agent</span>
 				<span class="rounded px-1.5 py-0.5 font-mono text-[9px] text-zinc-400 bg-zinc-800">DB + services</span>
 			</div>
 		</div>
@@ -136,7 +136,7 @@
 			<span class="text-cyan-400">production</span>
 		</div>
 		<p class="mt-2 text-center text-[11px] text-zinc-600">
-			Each environment runs its own Portlama agent with isolated Sync scopes. Code promotes through the pipeline via ticket-scoped deploys.
+			Each environment runs its own Lamaste agent with isolated Sync scopes. Code promotes through the pipeline via ticket-scoped deploys.
 		</p>
 	</div>
 </div>

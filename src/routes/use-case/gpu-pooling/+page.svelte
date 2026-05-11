@@ -9,7 +9,7 @@
 	let activeStep = $state<number | null>(null);
 
 	const pluginColorMap: Record<string, string> = {
-		Portlama: '#22d3ee',
+		Lamaste: '#22d3ee',
 		Herd: '#fbbf24'
 	};
 
@@ -28,11 +28,11 @@
 			time: 'Step 1',
 			title: 'Machines announce their models',
 			description:
-				'Each machine running Ollama or LM Studio registers with the Herd hub through Portlama. Herd discovers available models, VRAM capacity, and current load — zero configuration required.',
-			plugins: ['Herd', 'Portlama'],
+				'Each machine running Ollama or LM Studio registers with the Herd hub through Lamaste. Herd discovers available models, VRAM capacity, and current load — zero configuration required.',
+			plugins: ['Herd', 'Lamaste'],
 			color: '#fbbf24',
 			detail:
-				'Herd agents send periodic heartbeats to the hub with their model inventory and resource status. Discovery is automatic — install the agent, point it at Portlama, and models appear in the pool within seconds.'
+				'Herd agents send periodic heartbeats to the hub with their model inventory and resource status. Discovery is automatic — install the agent, point it at Lamaste, and models appear in the pool within seconds.'
 		},
 		{
 			time: 'Step 2',
@@ -49,7 +49,7 @@
 			title: 'A client requests inference',
 			description:
 				'You send a prompt from your laptop. Herd checks your ticket for herd:inference scope, then routes the request to the best available model. If the 4090 is busy, it falls back to the 3080.',
-			plugins: ['Herd', 'Portlama'],
+			plugins: ['Herd', 'Lamaste'],
 			color: '#22d3ee',
 			ticket: {
 				subject: 'onur-laptop',
@@ -72,7 +72,7 @@
 			title: 'Caravana uses the pool overnight',
 			description:
 				'At night, Caravana provisions a VM and gets a ticket with herd:inference scope. It sends hundreds of prompts through the pool as it builds features. Both GPUs work in parallel.',
-			plugins: ['Herd', 'Portlama'],
+			plugins: ['Herd', 'Lamaste'],
 			color: '#fb923c',
 			detail:
 				'When multiple requests arrive simultaneously, Herd distributes them across available agents based on current load and model compatibility. A queue ensures no request is dropped even if all GPUs are busy.'
@@ -150,7 +150,7 @@
 					<span
 						class="rounded-md px-2 py-0.5 font-mono text-[10px] font-medium"
 						style="color: #22d3ee; background: #22d3ee15"
-					>Portlama</span>
+					>Lamaste</span>
 				</div>
 				<h1 class="font-mono text-3xl font-semibold text-zinc-100 tracking-tight sm:text-4xl">
 					Pool Your Team's GPUs

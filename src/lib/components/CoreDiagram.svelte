@@ -40,7 +40,7 @@
 	<div class="mx-auto max-w-5xl">
 		<RevealOnScroll>
 			<h2 class="font-mono text-3xl font-semibold text-zinc-100 tracking-tight sm:text-4xl">
-				Portlama <span class="font-normal text-cyan-400">— The Foundation</span>
+				Lamaste <span class="font-normal text-cyan-400">— The Foundation</span>
 			</h2>
 		</RevealOnScroll>
 
@@ -63,7 +63,7 @@
 						fill="#22d3ee"
 						font-family="'JetBrains Mono', monospace"
 						font-size="13"
-						font-weight="600">Portlama</text
+						font-weight="600">Lamaste</text
 					>
 					<text
 						x="300"

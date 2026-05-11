@@ -5,7 +5,7 @@
 	import Footer from '$lib/components/Footer.svelte';
 
 	const pluginColorMap: Record<string, string> = {
-		Portlama: '#22d3ee',
+		Lamaste: '#22d3ee',
 		Sync: '#a78bfa',
 		Herd: '#fbbf24',
 		Caravana: '#fb923c',
@@ -30,37 +30,37 @@
 			subtitle: 'Full Ecosystem',
 			description:
 				'Two developers, one team member, three devices. File sync, overnight AI builds, GPU pooling, and session recording — all orchestrated through ticket-scoped sessions.',
-			plugins: ['Sync', 'Herd', 'Caravana', 'Shell', 'Portlama'],
+			plugins: ['Sync', 'Herd', 'Caravana', 'Shell', 'Lamaste'],
 			accentColor: '#22d3ee',
 			icon: 'M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'
 		},
 		{
 			slug: 'remote-access',
 			title: 'Remote Access Without SSH',
-			subtitle: 'Shell + Portlama',
+			subtitle: 'Shell + Lamaste',
 			description:
-				'Access your home server from anywhere. No SSH, no port forwarding — just Portlama tunnels and Shell\'s tmux relay. Every keystroke is recorded.',
-			plugins: ['Shell', 'Portlama'],
+				'Access your home server from anywhere. No SSH, no port forwarding — just Lamaste tunnels and Shell\'s tmux relay. Every keystroke is recorded.',
+			plugins: ['Shell', 'Lamaste'],
 			accentColor: '#34d399',
 			icon: 'M4 17l6-6-6-6M12 19h8'
 		},
 		{
 			slug: 'gpu-pooling',
 			title: 'Pool Your Team\'s GPUs',
-			subtitle: 'Herd + Portlama',
+			subtitle: 'Herd + Lamaste',
 			description:
 				'Three machines, five models, one inference pool. Herd discovers every Ollama and LM Studio instance on your network and routes requests to the best available GPU.',
-			plugins: ['Herd', 'Portlama'],
+			plugins: ['Herd', 'Lamaste'],
 			accentColor: '#fbbf24',
 			icon: 'M9 3v2m6-2v2M9 19v2m6-2v2M3 9h2m14 0h2M3 15h2m14 0h2M7 11a2 2 0 012-2h6a2 2 0 012 2v2a2 2 0 01-2 2H9a2 2 0 01-2-2v-2z'
 		},
 		{
 			slug: 'file-sync',
 			title: 'Sync Files Across Devices',
-			subtitle: 'Sync + Portlama',
+			subtitle: 'Sync + Lamaste',
 			description:
 				'Bidirectional file sync with scoped permissions. Each device gets exactly the access its ticket allows — read-only for some, full write for others. Archive and restore like iCloud.',
-			plugins: ['Sync', 'Portlama'],
+			plugins: ['Sync', 'Lamaste'],
 			accentColor: '#a78bfa',
 			icon: 'M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15'
 		},
@@ -70,7 +70,7 @@
 			subtitle: 'Full Setup · Animated',
 			description:
 				'Watch a 4-person AI startup set up their entire infrastructure from scratch. Domain registration to overnight AI builds, GPU pooling, training on H100s, and three isolated workstreams — on a $31/month homelab.',
-			plugins: ['Portlama', 'Sync', 'Herd', 'Caravana', 'Shell'],
+			plugins: ['Lamaste', 'Sync', 'Herd', 'Caravana', 'Shell'],
 			accentColor: '#e879f9',
 			icon: 'M13 10V3L4 14h7v7l9-11h-7z'
 		}
@@ -114,12 +114,12 @@
 						See it in action
 					</h1>
 					<p class="mt-4 mx-auto max-w-2xl text-lg text-zinc-400 leading-relaxed">
-						Each scenario shows how Lamalibre plugins work together through Portlama's
+						Each scenario shows how Lamalibre plugins work together through Lamaste's
 						ticket system. Every connection is authorized, every session is scoped.
 					</p>
 					<p class="mt-3 mx-auto max-w-2xl text-xs text-zinc-600 leading-relaxed">
 						Terminal commands shown are illustrative. All actions can be performed from the desktop app or CLI.
-						See the <a href="https://lamalibre.github.io/portlama/" target="_blank" rel="noopener noreferrer" class="text-zinc-500 hover:text-zinc-300 underline underline-offset-2 transition-colors">documentation</a> for full command reference.
+						See the <a href="https://lamalibre.github.io/lamaste/" target="_blank" rel="noopener noreferrer" class="text-zinc-500 hover:text-zinc-300 underline underline-offset-2 transition-colors">documentation</a> for full command reference.
 					</p>
 				</div>
 			</RevealOnScroll>
@@ -198,7 +198,7 @@
 			<!-- Bottom note -->
 			<RevealOnScroll delay={500}>
 				<p class="mt-12 text-center text-sm text-zinc-600">
-					Every arrow in these scenarios is a Portlama ticket — time-bound, scope-limited, automatically expired.
+					Every arrow in these scenarios is a Lamaste ticket — time-bound, scope-limited, automatically expired.
 				</p>
 			</RevealOnScroll>
 		</div>

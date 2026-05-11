@@ -6,8 +6,8 @@ export const accessNodes: AccessNode[] = [
 	{ id: 'scope-oss', label: '/oss/**', sublabel: 'Open source libs', x: 420, y: 50, color: '#a78bfa', appearsAt: 0 },
 	{ id: 'scope-freelance', label: '/freelance/**', sublabel: 'Investor favors', x: 640, y: 50, color: '#f97316', appearsAt: 0 },
 
-	// Portlama hub (center, y=160)
-	{ id: 'hub', label: 'Portlama Hub', sublabel: 'Ticket issuer · mTLS', x: 420, y: 155, color: '#22d3ee', appearsAt: 1 },
+	// Lamaste hub (center, y=160)
+	{ id: 'hub', label: 'Lamaste Hub', sublabel: 'Ticket issuer · mTLS', x: 420, y: 155, color: '#22d3ee', appearsAt: 1 },
 
 	// Team (y=270)
 	{ id: 'p-alex', label: 'Alex (admin)', sublabel: 'rw everywhere', x: 110, y: 270, color: '#34d399', appearsAt: 3 },
